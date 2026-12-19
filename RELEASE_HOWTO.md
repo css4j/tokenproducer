@@ -8,7 +8,7 @@ Please follow these steps to produce a new release of tokenproducer.
 obtain the sources. Any recent version should suffice.
 
 - Java 11 or later. You can install it from your favourite package manager or by
-downloading from [Adoptium](https://adoptium.net/).
+downloading from [Adoptium](https://adoptium.net/). Generally, Java 21 is used.
 
 - The [`genindex.py`](https://github.com/carlosame/index-html-generator/blob/main/genindex.py)
 script and a recent version of [Python](https://www.python.org/) (required to
